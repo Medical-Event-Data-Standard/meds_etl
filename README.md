@@ -4,6 +4,9 @@
 ![python](https://img.shields.io/badge/-Python_3.10-blue?logo=python&logoColor=white)
 ![Static Badge](https://img.shields.io/badge/MEDS-0.3.3-blue)
 
+> [!IMPORTANT]  
+> This ETL can be seen as superseded by other ETLs: [MIMIC-IV-MEDS](https://github.com/Medical-Event-Data-Standard/MIMIC_IV_MEDS) and [OMOP-MEDS](https://github.com/rvandewater/OMOP_MEDS), which include newer/more versions and are actively developed. Please first check which of these fits your use case better or compare their output.
+
 A collection of ETLs from common data formats to Medical Event Data Standard (MEDS).
 
 This package library currently supports:
